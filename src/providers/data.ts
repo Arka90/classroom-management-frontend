@@ -6,7 +6,6 @@ const options : CreateDataProviderOptions = {
     getList:{
       getEndpoint: ({resource}) => resource,
       buildQueryParams: async({resource,pagination,filters})=>{
-        console.log(resource,pagination,filters);
         const page = pagination?.currentPage ?? 1;
         const pageSize = pagination?.pageSize ?? 10;
 
